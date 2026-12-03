@@ -16,7 +16,7 @@
 
 ## Rats?
 
-NYC estimates about 3 million rats and runs ~152,000 initial rodent inspections a year, targeted mostly by 311 complaints. Yet these inspections focus on the callees rather than actual rat populations themselves. The richest fifth of blocks files 76% more complaints per rat found than the poorest fifth, yet the poor have 51% more infestations. 
+NYC estimates about 3 million rats and runs ~152,000 initial rodent inspections a year, targeted mostly by 311 complaints. Yet these inspections follow the callers rather than the rat populations themselves. The richest fifth of blocks files 76% more complaints per rat found than the poorest fifth, yet the poor have 51% more infestations. 
 
 Night Owl scores every block-sized cell in the city each month. Then, it flags the blocks that are likely rat-infested but quiet, and places a low-cost camera node, an **Owl**, where the model is least certain. Owl sightings flow back into the map and rerank the next placements.
 
@@ -63,15 +63,15 @@ Our node sensor consists of a Raspberry Pi 5, IMX219 NoIR camera, 850 nm IR illu
 
 ![Detector frames: rat box steady, passing person boxed separately](docs/media/detector-frames.jpg)
 
-The camera only wakes up upon heat or motion direction through the PIR, and once on, our fine-tuned YOLO11n detector decides on-device. Through local classification, only the event (timestamp, cell, confidence, small crop) goes to the local API, and no video is stored or uploaded. We respect the privacy of New Yorkers, and the last thing they'd like are cameras everywhere - these node sensors can physically only record rats!
+The camera only wakes up when the PIR detects heat or motion, and once on, our fine-tuned YOLO11n detector decides on-device. Through local classification, only the event (timestamp, cell, confidence, small crop) goes to the local API, and no video is stored or uploaded. We respect the privacy of New Yorkers, and the last thing they'd like are cameras everywhere - these node sensors can physically only record rats!
 
 ## Why can't we just stick with inspectors?
 
-NYC funds over 150,000 inspections. When multiplied by the average NYC Health Sanitarian salary (~$35/hr), this comes down to $5.25 million dollars spent just on inspections every year. 
+NYC funds over 150,000 inspections a year. Assuming about one hour per inspection at the average NYC Health Sanitarian wage (~$35/hr), that is roughly $5.25 million a year spent on inspections alone.
 
-A production node sensor running on XIAO ESP32S3 costs ~$30 to make, and can run for years (in 6 week intervals to recharge). Each sensor covers a 1.5 m<sup>2</sup> radius. Combined with the location prediction model, sensors can be placed in actual rat routes and eventually traced back to their burrows to be passed to DOHMH. 
+A production node sensor running on XIAO ESP32S3 costs ~$30 to make, and can run for years (in 6 week intervals to recharge). Each sensor watches roughly a 1.5 m radius. Combined with the location prediction model, sensors can be placed in actual rat routes and eventually traced back to their burrows to be passed to DOHMH. 
 
-Effectively, one Owl costs less than an hour of inspector work, is on 24/7, and lasts degrees of magnitude longer. The NYC's budget of $5M per year, they'd be able to place down 160,000 owl nodes around the city, all of which return feedback to enhance the next generation of placement nodes.
+Effectively, one Owl costs less than an hour of inspector work, is on 24/7, and lasts orders of magnitude longer. For that same ~$5M a year, the city could place about 160,000 Owl nodes, each feeding its sightings back to improve the next round of placements.
 
 ## Installation
 
@@ -106,9 +106,13 @@ pnpm --dir web build && pnpm --dir web lint
 | [api/](api/README.md) | FastAPI, event store, posterior updates, dashboard tool loop |
 | [model/](model/README.md) | Cell features, Models A/B, planner, backtest, enclosure |
 | [data/](data/README.md) | Open-data bake and dashboard history fetch |
-| [vision/](vision/RUNBOOK.md) | Detector training, evaluation, Pi runtime |
+| [vision/](vision/RUNBOOK.md) | Detector training, evaluation, Pi runtime; model bundles and evidence archives on [Releases](https://github.com/EthanChen5291/night-owl/releases/tag/vision-artifacts-2026-09) |
 | [city/](city/README.md) | H3 fixtures and 3D city bake |
 | [pitch/](pitch/README.md) | Deck, script, evidence receipts |
+
+## Team
+
+Built at DivHacks 2026 ([Devpost](https://devpost.com/software/barn-owl-vm9n3s)) by Ethan Chen (map and API), Bruno Rodriguez-Mendez (hardware and assistant), Utsav Sharma (rat detector) and Sanjavan Ghodasara (models and data).
 
 ## Acknowledgements
 

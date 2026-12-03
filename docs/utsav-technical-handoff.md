@@ -46,6 +46,6 @@ pnpm --dir web install --frozen-lockfile
 pnpm --dir web dev
 ```
 
-Run `uv run --project api pytest -q api/tests`, `pnpm --dir web build`, and `pnpm --dir web lint` for software checks. The [artifact index](../vision/artifacts/README.md) links the sealed V4 and V5 candidates, fresh-test evidence, formal event evidence, and live integration evidence with SHA256 and extraction checks. The [V5 candidate ZIP](../vision/artifacts/rat-litroom-v5-development-candidate-20260927.zip) predates its fresh failures; it is not a production release.
+Run `uv run --project api pytest -q api/tests`, `pnpm --dir web build`, and `pnpm --dir web lint` for software checks. The [artifact index](../vision/artifacts/README.md) links the sealed V4 and V5 candidates, fresh-test evidence, formal event evidence, and live integration evidence with SHA256 and extraction checks. The [V5 candidate ZIP](https://github.com/EthanChen5291/night-owl/releases/download/vision-artifacts-2026-09/rat-litroom-v5-development-candidate-20260927.zip) predates its fresh failures; it is not a production release.
 
 Before any broader detector claim, collect new whole-session plush and no-plush recordings, freeze source-only truth before inference, and audit alerts on their original frames. Improve the cap and shoe confusion using development data, then require a new independent test at fixed settings. Keep the city-model evaluation separate from the camera detector's evaluation.

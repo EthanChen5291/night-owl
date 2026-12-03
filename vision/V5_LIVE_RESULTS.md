@@ -41,7 +41,7 @@ integration and is not a physical location claim for the indoor camera.
 
 The bounded worker exited, removed its Unix socket, and the loopback reverse
 forward was canceled. No worker, socket, or port 18000 remained afterward.
-The [live evidence archive](artifacts/rat-litroom-v5-live-integration-evidence-20260927.zip)
+The [live evidence archive](https://github.com/EthanChen5291/night-owl/releases/download/vision-artifacts-2026-09/rat-litroom-v5-live-integration-evidence-20260927.zip)
 contains six crop/JSON pairs, worker configuration and statistics, the single
 relay journal, API before/after snapshots, source hashes, and the UI screenshot.
 

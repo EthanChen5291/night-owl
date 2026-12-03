@@ -55,3 +55,6 @@ api/fixtures/rodents/
 
 # assistant chat threads (api/chat_store.py)
 api/chat.db*
+
+# Model bundles and evidence archives live on GitHub Releases (vision-artifacts-2026-09)
+vision/artifacts/*.zip

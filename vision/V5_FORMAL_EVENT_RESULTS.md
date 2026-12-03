@@ -24,7 +24,7 @@ Sixteen false alerts target one baseball cap: fifteen while it is stationary and
 - Frozen source truth SHA256: `754fa86b0dc8ed02ea3fd533454fcf0a4c07101fc5337afac6421290b312891b`. The separate root release pins source, truth, model, and all four inference/runner implementation files before the one replay.
 - Every original video frame was processed. Source-only presence review used sampled frames plus denser boundary checks and actual presentation timestamps. All emitted source frames and crops were then inspected. Root checked representative positive, cap, and shoe evidence. No API POST occurred in this recorded test.
 
-The raw report retains its original pending-audit status. A separate `audited_result.json` and `ROOT_ADJUDICATION.md` record the completed visual review and failed gate. The [evidence ZIP](artifacts/rat-litroom-v5-formal-event-evidence-20260927.zip) contains both originals, frozen truth, exact code, logs, all event crops, audit records, and a checksum verifier. See the [artifact index](artifacts/README.md) for the archive hash.
+The raw report retains its original pending-audit status. A separate `audited_result.json` and `ROOT_ADJUDICATION.md` record the completed visual review and failed gate. The [evidence ZIP](https://github.com/EthanChen5291/night-owl/releases/download/vision-artifacts-2026-09/rat-litroom-v5-formal-event-evidence-20260927.zip) contains both originals, frozen truth, exact code, logs, all event crops, audit records, and a checksum verifier. See the [artifact index](artifacts/README.md) for the archive hash.
 
 ## What follows
 

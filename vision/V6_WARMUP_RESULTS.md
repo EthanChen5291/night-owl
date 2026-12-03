@@ -15,4 +15,4 @@ The comparison audit at `vision/runs/modal-rat-v6-warmup-20260927/COMPARISON_REP
 
 The higher person and floor-rat scores are consistent with warmup affecting this run, but one seed cannot establish that warmup caused the original V6 failure. All scores come from clips already used for model decisions, so they do not establish fresh-scene performance.
 
-The [comparison archive](artifacts/rat-litroom-v6-warmup-comparison-20260927.zip) contains the weights, resolved settings, logs, and audit. SHA256: `412034c6e1f870e735b3d6787eb40d70136ef66b6bded0fc127afc42f9e4b09d`, 28,907,334 bytes. Root checked its CRC and all 26 file hashes. It references the original V6 archives for the unchanged dataset.
+The [comparison archive](https://github.com/EthanChen5291/night-owl/releases/download/vision-artifacts-2026-09/rat-litroom-v6-warmup-comparison-20260927.zip) contains the weights, resolved settings, logs, and audit. SHA256: `412034c6e1f870e735b3d6787eb40d70136ef66b6bded0fc127afc42f9e4b09d`, 28,907,334 bytes. Root checked its CRC and all 26 file hashes. It references the original V6 archives for the unchanged dataset.
