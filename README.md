@@ -117,3 +117,7 @@ Built at DivHacks 2026 ([Devpost](https://devpost.com/software/barn-owl-vm9n3s))
 ## Acknowledgements
 
 NYC Open Data (311, DOHMH rodent inspections, PLUTO, DSNY, DOB), US Census ACS, NOAA, [H3](https://h3geo.org), [LightGBM](https://github.com/microsoft/LightGBM), [Ultralytics YOLO11](https://github.com/ultralytics/ultralytics), [three.js](https://threejs.org). The project was previously named Barn Owl; that name survives only in Pi paths and the `barn-owl.tech` domain.
+
+## License
+
+[MIT](LICENSE). Open data sources and third-party models keep their own terms.
